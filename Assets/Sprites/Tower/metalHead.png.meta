@@ -1,0 +1,473 @@
+fileFormatVersion: 2
+guid: ff5f876902b1d2d4e9c542e2bc946da7
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -6832452538360230599
+    second: south-Sheet_0
+  - first:
+      213: 7536326617921690017
+    second: south-Sheet_1
+  - first:
+      213: -4952205521308531648
+    second: south-Sheet_2
+  - first:
+      213: 1728983685888272453
+    second: south-Sheet_3
+  - first:
+      213: 4207147289426639230
+    second: south-Sheet_4
+  - first:
+      213: 8604988366589163352
+    second: south-Sheet_5
+  - first:
+      213: 6362682851351186542
+    second: south-Sheet_6
+  - first:
+      213: -610715222859730075
+    second: south-Sheet_7
+  - first:
+      213: -8175017551634100795
+    second: south-Sheet_8
+  - first:
+      213: 4627044122640775421
+    second: south-Sheet_9
+  - first:
+      213: 8143224562960807135
+    second: south-Sheet_10
+  - first:
+      213: -188483580869426065
+    second: south-Sheet_11
+  - first:
+      213: -4511803996036273582
+    second: south-Sheet_12
+  - first:
+      213: -4720312270515497172
+    second: south-Sheet_13
+  - first:
+      213: -7751575257566360912
+    second: south-Sheet_14
+  - first:
+      213: -5362988216725906460
+    second: south-Sheet_15
+  - first:
+      213: -2163516256304362388
+    second: south-Sheet_16
+  - first:
+      213: -3146134047861746548
+    second: south-Sheet_17
+  - first:
+      213: -4090504339649418817
+    second: south-Sheet_18
+  - first:
+      213: -7109056081370358274
+    second: south-Sheet_19
+  - first:
+      213: -4547430485757436638
+    second: south-Sheet_20
+  - first:
+      213: 6422577545838738602
+    second: south-Sheet_21
+  - first:
+      213: -5718863693869779859
+    second: south-Sheet_22
+  - first:
+      213: 8716121187426722867
+    second: south-Sheet_23
+  - first:
+      213: 3258632975925776601
+    second: south-Sheet_24
+  - first:
+      213: -3235960507550301197
+    second: south-Sheet_25
+  - first:
+      213: 8209088238222719152
+    second: south-Sheet_26
+  - first:
+      213: -5013975903264588783
+    second: south-Sheet_27
+  - first:
+      213: 5381747865031948359
+    second: south-Sheet_28
+  - first:
+      213: 8599432622846392922
+    second: south-Sheet_29
+  - first:
+      213: 5480535107113728892
+    second: south-Sheet_30
+  - first:
+      213: 670208574200164361
+    second: south-Sheet_31
+  - first:
+      213: -7290225041084077813
+    second: south-Sheet_32
+  - first:
+      213: -6611066148845967392
+    second: south-Sheet_33
+  - first:
+      213: -972296226712569830
+    second: south-Sheet_34
+  - first:
+      213: -7763584052992630827
+    second: south-Sheet_35
+  - first:
+      213: 4935547148079012331
+    second: south-Sheet_36
+  - first:
+      213: 7233718775108831839
+    second: south-Sheet_37
+  - first:
+      213: -2802673211129477518
+    second: south-Sheet_38
+  - first:
+      213: 5987058597685571440
+    second: south-Sheet_39
+  - first:
+      213: -4057447873434913456
+    second: south-Sheet_40
+  - first:
+      213: -8409404719616836390
+    second: south-Sheet_41
+  - first:
+      213: -1081411346957132941
+    second: south-Sheet_42
+  - first:
+      213: 8370449504305525819
+    second: south-Sheet_43
+  - first:
+      213: -2001686955103083447
+    second: south-Sheet_44
+  - first:
+      213: 7887287212758343508
+    second: south-Sheet_45
+  - first:
+      213: 5223045577751569194
+    second: south-Sheet_46
+  - first:
+      213: -154289358243903019
+    second: south-Sheet_47
+  - first:
+      213: -4871904580800157027
+    second: south-Sheet_48
+  - first:
+      213: 255048689017983243
+    second: south-Sheet_49
+  - first:
+      213: -8639830428365575028
+    second: south-Sheet_50
+  - first:
+      213: -6719829863263733702
+    second: south-Sheet_51
+  - first:
+      213: -7058473689021698814
+    second: south-Sheet_52
+  - first:
+      213: -2988508197420976810
+    second: south-Sheet_53
+  - first:
+      213: -2614088166234782065
+    second: south-Sheet_54
+  - first:
+      213: -6503815101589100726
+    second: south-Sheet_55
+  - first:
+      213: -2084793427589530616
+    second: south-Sheet_56
+  - first:
+      213: 2174368929774344143
+    second: south-Sheet_57
+  - first:
+      213: -7602718771401240379
+    second: south-Sheet_58
+  - first:
+      213: 1476956976736154309
+    second: south-Sheet_59
+  - first:
+      213: 1180984547824309343
+    second: south-Sheet_60
+  - first:
+      213: 7878785568011993777
+    second: south-Sheet_61
+  - first:
+      213: -3615348770244384131
+    second: south-Sheet_62
+  - first:
+      213: -5336842047747782672
+    second: south-Sheet_63
+  - first:
+      213: -1142549315806155347
+    second: south-Sheet_64
+  - first:
+      213: 1867635646843060452
+    second: south-Sheet_65
+  - first:
+      213: -7562098417966014068
+    second: south-Sheet_66
+  - first:
+      213: 3408961511988111912
+    second: south-Sheet_67
+  - first:
+      213: 5588257704854747355
+    second: south-Sheet_68
+  - first:
+      213: 8994436560973175747
+    second: south-Sheet_69
+  - first:
+      213: -5215498167265149363
+    second: south-Sheet_70
+  - first:
+      213: -2287358051055577735
+    second: south-Sheet_71
+  - first:
+      213: 4382371341342138564
+    second: south-Sheet_72
+  - first:
+      213: -1840402900603609437
+    second: south-Sheet_73
+  - first:
+      213: 3396720562510427469
+    second: south-Sheet_74
+  - first:
+      213: 6456428269323384277
+    second: south-Sheet_75
+  - first:
+      213: -950789076441483802
+    second: south-Sheet_76
+  - first:
+      213: 3158591300134999327
+    second: south-Sheet_77
+  - first:
+      213: -3109218182432389550
+    second: south-Sheet_78
+  - first:
+      213: 5094830604083629487
+    second: south-Sheet_79
+  - first:
+      213: 2164423047869419336
+    second: south-Sheet_80
+  - first:
+      213: -2452144064451197073
+    second: south-Sheet_81
+  - first:
+      213: -1341521943523852286
+    second: south-Sheet_82
+  - first:
+      213: -5319784362294883748
+    second: south-Sheet_83
+  - first:
+      213: 2113261998256726117
+    second: south-Sheet_84
+  - first:
+      213: 7110410760585433326
+    second: south-Sheet_85
+  - first:
+      213: -8317824512057069523
+    second: south-Sheet_86
+  - first:
+      213: 287457252030270759
+    second: south-Sheet_87
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 124
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: metalHead_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 124
+        height: 124
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 30c6a385bca681c49bebd4449497689c
+      internalID: 671155656
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: metalHead_1
+      rect:
+        serializedVersion: 2
+        x: 124
+        y: 0
+        width: 124
+        height: 124
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: df15cad0487efb344b8cbe5481138ae4
+      internalID: 1188928817
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: metalHead_2
+      rect:
+        serializedVersion: 2
+        x: 248
+        y: 0
+        width: 124
+        height: 124
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e5dd5475c191de3459f8589e9cb7d2e4
+      internalID: 824435858
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: metalHead_3
+      rect:
+        serializedVersion: 2
+        x: 372
+        y: 0
+        width: 124
+        height: 124
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4c31d67c6dcc2174497e864e75199feb
+      internalID: -1607396095
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 3875b329a09063147bc06bd5676a61c5
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      metalHead_0: 671155656
+      metalHead_1: 1188928817
+      metalHead_2: 824435858
+      metalHead_3: -1607396095
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

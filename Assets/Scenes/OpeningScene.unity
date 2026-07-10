@@ -291,7 +291,7 @@ RectTransform:
   m_AnchorMin: {x: 0, y: 0}
   m_AnchorMax: {x: 0, y: 0}
   m_AnchoredPosition: {x: 150, y: 220}
-  m_SizeDelta: {x: 300, y: 100}
+  m_SizeDelta: {x: 580, y: 100}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &256728254
 MonoBehaviour:
@@ -313,7 +313,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: "\uC8FC\uC778\uACF5"
+  m_text: "\uC0AC\uC6D0 \uC774\uC11C\uC601"
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: e69228e8f1c2fe241ad0122812a31d3c, type: 2}
   m_sharedMaterial: {fileID: 985366075069992048, guid: e69228e8f1c2fe241ad0122812a31d3c, type: 2}
@@ -347,7 +347,7 @@ MonoBehaviour:
   m_fontSizeMin: 18
   m_fontSizeMax: 72
   m_fontStyle: 0
-  m_HorizontalAlignment: 2
+  m_HorizontalAlignment: 4
   m_VerticalAlignment: 256
   m_textAlignment: 65535
   m_characterSpacing: 0
@@ -670,7 +670,7 @@ MonoBehaviour:
   switchInterval: 5
   fadeDuration: 0.5
   nextSceneName: MainScreen
-  autoLoadDelay: 2
+  autoLoadDelay: 1
   enableTextCycling: 1
   targetText: {fileID: 863224739}
   texts:

@@ -11,6 +11,18 @@ EditorBuildSettings:
   - enabled: 1
     path: Assets/Scenes/MainScreen.unity
     guid: 8c9cfa26abfee488c85f1582747f6a02
+  - enabled: 1
+    path: Assets/Scenes/GameOver.unity
+    guid: 534c042502fad674489392b6ba92a366
+  - enabled: 1
+    path: Assets/Scenes/DayPassed.unity
+    guid: 9ab440c7ebfd7364cbfc54fc0a78b55d
+  - enabled: 1
+    path: Assets/Scenes/GameplayScene.unity
+    guid: a917ed96ef57fb547820f3c22638f2eb
+  - enabled: 1
+    path: Assets/Scenes/EndingScene.unity
+    guid: 0a692347bf525774f965c0c479d8c3e9
   m_configObjects:
     com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 2bcd2660ca9b64942af0de543d8d7100, type: 3}
   m_UseUCBPForAssetBundles: 0
