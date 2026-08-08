@@ -66,6 +66,11 @@ crashlytics-build.properties
 /.plastic/
 
 # ==============================
+#  AI assistant local settings
+# ==============================
+.claude/
+
+# ==============================
 #  OS junk
 # ==============================
 .DS_Store
